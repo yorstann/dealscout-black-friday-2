@@ -1,8 +1,8 @@
 # DealScout — Black Friday 2026 deals, checked live
 
-[![Black Friday deal finder](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/competitions/black-friday-deal-finder-01)
-[![DealScout rank](https://make.fun/badge/black-friday-deal-finder-01/yorstann/dealscout-black-friday-2/rank.svg)](https://make.fun/competitions/black-friday-deal-finder-01)
-[![DealScout score](https://make.fun/badge/black-friday-deal-finder-01/yorstann/dealscout-black-friday-2/score.svg)](https://make.fun/competitions/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/yorstann/dealscout-black-friday-2/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/yorstann/dealscout-black-friday-2/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 DealScout is a Black Friday 2026 deal finder with **80 real deals** across **7 stores** (Amazon, Best Buy, Walmart, Target, Kohl's, Newegg, Home Depot) and **8 categories** (TVs, Laptops & PCs, PC Parts, Audio, Home, Tools, Toys & Games, Fashion). Total savings on the board: **$14,077.65**, including **13 new all-time lows** and a biggest cut of 79%.
 
